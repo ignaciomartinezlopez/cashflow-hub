@@ -1,3 +1,5 @@
+<img src="media/logo.png" alt="Cashflow Hub logo" width="96" align="left">
+
 # Cashflow Hub
 
 **A private, offline-first personal finance app.** Import your bank statements, see where your money goes, keep a monthly budget and follow your investments and net worth, all in one place. Your data stays encrypted on your own device.
