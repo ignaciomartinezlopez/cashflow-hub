@@ -2,7 +2,7 @@
 
 **A private, offline-first personal finance app.** Import your bank statements, see where your money goes, keep a monthly budget and follow your investments and net worth, all in one place. Your data stays encrypted on your own device.
 
-> **Status:** v0.7, in progress. A personal project that I use every day.
+> **Status:** v0.8, in progress. A personal project that I use every day.
 > **Source code is private.** This repository is only a showcase: README and screenshots.
 
 ![Home: market summary, net worth and accounts (dark theme)](media/desktop-dark-home.png)
@@ -11,7 +11,7 @@
 
 People who want a clear picture of their money without handing bank logins or transaction history to a third-party service. You download the statements from your bank and Cashflow Hub does the rest, privately.
 
-The interface is in Spanish. Numbers, dates and CSV exports follow Spanish conventions, so the exports open directly in Excel.
+The interface is available in **English and Spanish**. By default it follows your browser's language, and you can switch it in Settings. Numbers and dates follow the language you choose.
 
 ## Features
 
@@ -25,6 +25,7 @@ The interface is in Spanish. Numbers, dates and CSV exports follow Spanish conve
 - **Market overview.** Indices, currencies and an economic calendar, using public delayed data.
 - **Keyboard first.** Use `Ctrl+K` to search and jump anywhere.
 - **Light and dark themes**, and a "reduce motion" setting.
+- **English and Spanish** interface, switchable in Settings.
 - **Export to CSV**, ready for Excel.
 - **Installable (PWA).** It works offline on desktop and mobile.
 
@@ -38,7 +39,7 @@ The interface is in Spanish. Numbers, dates and CSV exports follow Spanish conve
 | --- | --- |
 | ![Portfolio: contributed vs. generated](media/desktop-dark-portfolio.png) | ![Mobile home (light)](media/mobile-light-home.png) ![Mobile transactions (dark)](media/mobile-dark-transactions.png) |
 
-*Inside the app it is still called "Mi Hub", the name you see in the screenshots. All screenshots use built-in **sample data**. Every bank, merchant and amount shown is made up.*
+*All screenshots use built-in **sample data**. Every bank, merchant and amount shown is made up.*
 
 ## Privacy by design
 
